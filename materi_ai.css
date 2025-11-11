@@ -1,0 +1,110 @@
+/* Mengaplikasikan font kustom */
+body {
+    font-family: 'Roboto', sans-serif;
+    scroll-behavior: smooth;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.font-poppins {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* --- STYLING KUIS --- */
+
+/* Tombol Pilihan Jawaban */
+.quiz-option {
+    display: block;
+    width: 100%;
+    text-align: left;
+    padding: 0.85rem 1.25rem;
+    border: 2px solid #E5E7EB;
+    /* gray-200 */
+    border-radius: 0.5rem;
+    /* rounded-lg */
+    background-color: #FFFFFF;
+    /* white */
+    transition: all 0.2s ease-in-out;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.quiz-option:hover:not(:disabled) {
+    border-color: #3B82F6;
+    /* blue-500 */
+    background-color: #EFF6FF;
+    /* blue-50 */
+}
+
+/* Tombol setelah dipilih (sebelum dicek) */
+.quiz-option.selected-answer {
+    font-weight: 700;
+    border-color: #3B82F6;
+    /* blue-500 */
+}
+
+/* Tombol setelah dicek (BENAR) */
+.quiz-option.correct-answer {
+    border-color: #10B981;
+    /* green-500 */
+    background-color: #D1FAE5;
+    /* green-100 */
+    color: #065F46;
+    /* green-800 */
+    font-weight: 700;
+}
+
+/* Tombol setelah dicek (SALAH) */
+.quiz-option.wrong-answer {
+    border-color: #EF4444;
+    /* red-500 */
+    background-color: #FEE2E2;
+    /* red-100 */
+    color: #991B1B;
+    /* red-800 */
+    font-weight: 700;
+    opacity: 0.8;
+    /* Sedikit redup */
+}
+
+/* Menonaktifkan tombol setelah dijawab */
+.quiz-option:disabled {
+    cursor: not-allowed;
+}
+
+/* Kontainer Penjelasan Jawaban */
+.quiz-explanation {
+    background-color: #F9FAFB;
+    /* gray-50 */
+    border-left-width: 4px;
+}
+
+/* Utility class 'hidden' */
+.hidden {
+    display: none;
+}
+
+/* --- STYLING VIDEO RESPONSIF --- */
+.video-container {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    padding-top: 56.25%;
+    /* 16:9 Aspect Ratio */
+    border-radius: 0.5rem;
+    /* rounded-lg */
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+}

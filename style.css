@@ -1,0 +1,275 @@
+:root {
+    /* Palet Warna */
+    --bg-main: #F8F9FA;
+    --bg-white: #FFFFFF;
+    --color-primary: #0D6EFD;
+    /* Biru Teknologi */
+    --color-accent: #FF6600;
+    /* Oranye Terang (CTA) */
+    --color-accent-hover: #E65C00;
+    /* Oranye lebih gelap */
+    --color-text-dark: #212529;
+    --color-text-light: #495057;
+
+    /* Tipografi */
+    --font-heading: 'Poppins', sans-serif;
+    --font-body: 'Roboto', sans-serif;
+}
+
+/* Reset Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--bg-main);
+    color: var(--color-text-light);
+    line-height: 1.6;
+}
+
+/* =================================
+           2. Utilitas & Elemen Dasar
+           ================================= */
+
+/* Kontainer untuk membatasi lebar konten */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Pengaturan Judul (Headings) */
+h1,
+h2,
+h3 {
+    font-family: var(--font-heading);
+    color: var(--color-text-dark);
+    margin-bottom: 1rem;
+    line-height: 1.3;
+}
+
+h1 {
+    font-size: 2rem;
+    /* Ukuran besar untuk Hero */
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+h2 {
+    font-size: 2.2rem;
+    text-align: center;
+    margin-top: 3rem;
+    /* Jarak antar bagian */
+    margin-bottom: 2rem;
+}
+
+h3 {
+    font-size: 1.4rem;
+    color: var(--color-primary);
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+/* =================================
+           3. Penataan Bagian (Sections)
+           ================================= */
+
+/* --- 3.1 Bagian Hero --- */
+.hero {
+    background-color: var(--bg-white);
+    padding: 5rem 0;
+    /* Padding vertikal besar */
+    text-align: center;
+}
+
+.hero .subjudul {
+    font-size: 1.15rem;
+    color: var(--color-text-light);
+    max-width: 700px;
+    /* Batasi lebar subjudul */
+    margin: 1rem auto 0;
+}
+
+/* --- 3.2 Bagian Inovasi Unggulan (Fitur) --- */
+.fitur {
+    padding: 2rem 0;
+}
+
+.kartu-container {
+    display: grid;
+    /* Mobile-First: 1 kolom */
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+/* --- 3.3 Penataan Kartu --- */
+.kartu {
+    background-color: var(--bg-white);
+    padding: 2rem;
+    border-radius: 10px;
+    /* Sudut melengkung */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    /* Bayangan halus */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efek Interaktif Kartu (Hover) */
+.kartu:hover {
+    transform: translateY(-5px);
+    /* Sedikit terangkat */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    /* Bayangan lebih jelas */
+}
+
+.no-underline {
+    text-decoration: none;
+    color: inherit;
+}
+
+.kartu h3 {
+    margin-bottom: 0.75rem;
+}
+
+/* --- 3.4 Bagian Panduan Alur Belajar --- */
+.panduan {
+    background-color: var(--bg-white);
+    padding: 3rem 0;
+    margin-top: 3rem;
+}
+
+.panduan-layout {
+    display: flex;
+    /* Mobile-First: Menumpuk vertikal */
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+.panduan-teks {
+    flex-basis: 100%;
+    /* Lebar penuh di mobile */
+}
+
+.panduan-teks ul {
+    margin-left: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.panduan-teks li {
+    margin-bottom: 0.5rem;
+}
+
+.panduan-cta {
+    flex-basis: 100%;
+    /* Lebar penuh di mobile */
+    text-align: center;
+}
+
+/* Placeholder Visual (Kolom Kanan) */
+.visual-placeholder {
+    font-size: 4rem;
+    font-weight: 700;
+    color: var(--color-accent);
+    background-color: #FFF0E6;
+    /* Warna oranye sangat muda */
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    user-select: none;
+    /* Agar tidak bisa diseleksi */
+}
+
+/* Tombol CTA (Call to Action) */
+.cta-button {
+    display: inline-block;
+    background-color: var(--color-accent);
+    color: var(--bg-white);
+    padding: 0.8rem 2.5rem;
+    font-family: var(--font-heading);
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: var(--color-accent-hover);
+    transform: scale(1.03);
+    /* Sedikit membesar saat hover */
+}
+
+/* --- 3.5 Bagian Footer --- */
+footer {
+    padding: 2.5rem 0;
+    text-align: center;
+    margin-top: 3rem;
+    background-color: var(--color-text-dark);
+    color: var(--bg-main);
+}
+
+footer p {
+    margin-bottom: 0;
+    font-size: 0.9rem;
+}
+
+/* =================================
+           4. Media Queries (Responsif)
+           ================================= */
+
+/* Tampilan Tablet (Medium) */
+@media (min-width: 768px) {
+    h1 {
+        font-size: 3.2rem;
+    }
+
+    /* Ubah kartu menjadi 3 kolom */
+    .kartu-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Ubah layout panduan menjadi 2 kolom */
+    .panduan-layout {
+        flex-direction: row;
+        /* Berdampingan */
+        align-items: flex-start;
+        /* Rata atas */
+    }
+
+    .panduan-teks {
+        flex-basis: 55%;
+        /* Kolom kiri 55% */
+    }
+
+    .panduan-cta {
+        flex-basis: 45%;
+        /* Kolom kanan 45% */
+        margin-top: 2rem;
+        /* Beri jarak sedikit */
+    }
+}
+
+/* Tampilan Desktop (Large) */
+@media (min-width: 992px) {
+    h1 {
+        font-size: 3.5rem;
+    }
+
+    .panduan-teks {
+        flex-basis: 60%;
+        /* Teks sedikit lebih lebar di desktop */
+    }
+
+    .panduan-cta {
+        flex-basis: 40%;
+    }
+}
